@@ -23,6 +23,17 @@ void main() {
     s3.calculateArea();
     s3.calculatePerimeter();
 
+    IO.println("------------------");
+    Shape s = new Circle();
+    s.draw();
+
+    s = new Rectangle();
+    s.draw();
+
+    s = new Triangle();
+    s.draw();
+
+    IO.println("------------------");
     Circle c2 = new Circle(10.0);
     c2.draw();
     c2.calculateArea();
